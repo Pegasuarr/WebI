@@ -1,0 +1,8 @@
+?
+<template> <!--for writing a html and also it must has with both script and template -->
+
+</template>
+
+<style> /* optional for writing CSS */
+
+</style>

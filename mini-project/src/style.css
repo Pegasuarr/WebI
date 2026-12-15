@@ -1,0 +1,4 @@
+@import "tailwindcss";
+body { background: #f3f6fb; color: #14213d; line-height: 1.7; }
+.btn { background: #1d4ed8; color: white; padding: .5rem 1rem; border-radius: .5rem; cursor: pointer; }
+h1 { font-size: 1.875rem; font-weight: 700; margin-bottom: 1rem; }

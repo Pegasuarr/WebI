@@ -1,0 +1,12 @@
+<template>
+    <div>
+        <button @click="show = !show">Toggle</button>
+        <transition name="custom-transition">
+            <p v-if="show">This element will transition</p>
+        </transition>
+    </div>
+</template>
+
+<script>
+import 
+</script>

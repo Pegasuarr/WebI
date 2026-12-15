@@ -1,0 +1,1 @@
+<img :src="product.image" :alt="product.name" class="w-full max-w-md rounded-xl mb-4">

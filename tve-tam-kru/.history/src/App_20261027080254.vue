@@ -1,0 +1,11 @@
+<template>
+  <p>Original Price: {{ price }}</p>
+  <p>Price with Tax: {{ priceWithTax }}</p>
+</template>
+
+<script>
+import { ref,computed } from 'vue';
+</script>
+
+const price = ref(100)
+const taxRate=

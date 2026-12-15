@@ -1,0 +1,20 @@
+<!-- <script setup> // for writing a js
+
+</script> -->
+
+<template> <!--for writing a html and also it must has with both script and template -->
+  <div class="bg-blue-700">
+  <p class="p-5 text-white text-3xl">Header</p>
+</div>
+  <div>
+    <aside>side bar</aside>
+    <main>main content</main>
+  </div>
+  <div ">
+    <p>Footer</p>
+  </div>
+</template>
+
+<!-- <style> /* optional for writing CSS */
+
+</style> -->

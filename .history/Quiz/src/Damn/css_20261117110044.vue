@@ -1,0 +1,18 @@
+<template>
+    <div>
+        <button @click="show = !show">Toggle</button>
+        <transition name="custom-transition">
+            <p v-if="show">This element will transition</p>
+        </transition>
+    </div>
+</template>
+
+<script>
+import { ref } from 'vue';
+
+const show = ref(true);
+</script>
+
+<style>
+
+</style>

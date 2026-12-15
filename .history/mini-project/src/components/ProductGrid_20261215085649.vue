@@ -1,0 +1,1 @@
+<img :src="item.image" :alt="item.name" class="w-full h-36 object-cover rounded-lg mb-2">

@@ -1,0 +1,8 @@
+<template>
+  <p>Original Price: {{ price }}</p>
+  <p>Price with Tax: {{ priceWithTax }}</p>
+</template>
+
+<script>
+import {}
+</script>

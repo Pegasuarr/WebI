@@ -1,0 +1,16 @@
+<script setup>
+import{reactive,computed} from 'vue';
+    const authorName = reactive({
+        name: 'Osja Nas',
+        published: 5
+    });
+</script>
+
+<template>
+    <div class="w-1/2 h-80 border-3 border-pink-400 rounded -2x1 p-5 mt-5 ml-5">
+
+            <p>Author's name: </p>
+            <span>Has published: </span>
+    
+    </div>    
+</template>

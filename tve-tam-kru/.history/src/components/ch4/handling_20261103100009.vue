@@ -1,0 +1,10 @@
+<template>
+    <div>
+        <button @click="handleClick">Click Me</button>
+        <p>{{ message }}</p>
+    </div>
+</template>
+
+<script>
+    import{ref}
+</script>

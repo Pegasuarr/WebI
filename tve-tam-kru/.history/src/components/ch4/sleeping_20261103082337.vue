@@ -1,0 +1,16 @@
+<script setup>
+
+
+</script>
+
+<template>
+    <div class="w-1/2 h-auto mt-auto border-2 border-blue-800 rounded-2">
+    
+    <h1 class="text-3x1 text">Total Price Calculator</h1>
+        <div>
+            <label> Original price</label>
+            <input type="number">
+        </div>
+        </div>
+
+</template>
