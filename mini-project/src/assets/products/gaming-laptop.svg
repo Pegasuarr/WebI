@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none">
+  <rect width="240" height="200" rx="16" fill="#F1F5F9"/>
+  <rect x="40" y="30" width="160" height="102" rx="8" fill="#0F172A" stroke="#334155" stroke-width="3"/>
+  <rect x="48" y="38" width="144" height="86" rx="4" fill="url(#gamingScreen)"/>
+  <path d="M24 136h192l12 20a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6l12-20Z" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+  <rect x="48" y="142" width="144" height="6" rx="2" fill="url(#rgbBar)"/>
+  <rect x="96" y="152" width="48" height="6" rx="2" fill="#334155"/>
+  <defs>
+    <linearGradient id="gamingScreen" x1="48" y1="38" x2="192" y2="124" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E1B4B"/>
+      <stop offset="0.5" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="rgbBar" x1="48" y1="142" x2="192" y2="142" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EF4444"/>
+      <stop offset="0.5" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+</svg>
